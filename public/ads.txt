@@ -1,0 +1,2 @@
+# Google AdSense ads.txt for AMIN GOLD
+google.com, pub-5460050632647469, DIRECT, f08c47fec0942fa0

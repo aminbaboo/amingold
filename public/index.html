@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMIN GOLD — House of Fine Gold, Diamond & Bridal Jewellery</title>
+  <meta name="description" content="AMIN GOLD is a luxury jewellery house offering 24K, 22K, 21K, and 18K gold, diamond, and bridal pieces with live & manual gold rates, purity calculator, online & WhatsApp ordering, and gold guides." />
+
+  <!-- Google AdSense Head Tag (Uncomment and replace ca-pub-0000000000000000 after approval) -->
+  <!--
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000"
+     crossorigin="anonymous"></script>
+  -->
+
+  <style>
+    :root {
+      --bg: #0b0a08;
+      --surface: #14120e;
+      --surface-2: #1c1913;
+      --gold: #d4af37;
+      --gold-light: #f2d77e;
+      --gold-dim: #8f721e;
+      --text: #f6f3ec;
+      --muted: #b3aa99;
+      --border: #2b251a;
+      --wa: #25d366;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Georgia", "Times New Roman", serif;
+      line-height: 1.55;
+    }
+    .sans { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Top Rate Ticker */
+    .ticker-bar {
+      background: linear-gradient(90deg, #17130a, #241d0d, #17130a);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 18px;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .ticker-items { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+    .ticker-items strong { color: var(--gold-light); }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(11, 10, 8, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-size: 1.45rem;
+      letter-spacing: 4px;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+    .brand span { color: var(--text); font-weight: 400; }
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.82rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    nav a:hover { color: var(--gold-light); }
+    .header-actions { display: flex; gap: 10px; align-items: center; }
+
+    .btn {
+      padding: 9px 15px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .btn:hover { border-color: var(--gold); color: var(--gold-light); }
+    .btn-gold {
+      background: linear-gradient(135deg, #c69f24, #ebd073);
+      color: #111;
+      border: none;
+    }
+    .btn-gold:hover { opacity: 0.93; color: #111; }
+    .btn-wa {
+      background: var(--wa);
+      color: #091d11;
+      border: none;
+    }
+    .btn-wa:hover { opacity: 0.93; color: #091d11; }
+    .btn-sm { padding: 6px 10px; font-size: 0.78rem; }
+
+    /* Hero */
+    .hero {
+      padding: 76px 24px 60px;
+      text-align: center;
+      background: radial-gradient(circle at top center, rgba(212, 175, 55, 0.16), transparent 62%), var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+    .kicker {
+      color: var(--gold);
+      font-size: 0.78rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 5vw, 3.65rem);
+      font-weight: 400;
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .hero-cta { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+
+    /* Layout */
+    .container { max-width: 1240px; margin: 0 auto; padding: 52px 24px; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-head h2 { font-size: 1.8rem; font-weight: 400; color: var(--gold-light); letter-spacing: 1px; }
+    .section-head p { color: var(--muted); font-size: 0.9rem; }
+
+    /* AdSense Reserved Container */
+    .ad-box {
+      max-width: 1240px;
+      margin: 20px auto;
+      min-height: 90px;
+      padding: 14px;
+      border: 1px dashed #3a3120;
+      background: #110f0b;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    /* Gold Rates */
+    .rates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .rate-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      text-align: center;
+    }
+    .rate-card .label { font-size: 0.74rem; letter-spacing: 1.8px; color: var(--muted); text-transform: uppercase; }
+    .rate-card .val { font-size: 1.32rem; font-weight: 700; color: var(--gold-light); margin-top: 6px; }
+    .rate-card .note { font-size: 0.75rem; color: var(--muted); margin-top: 4px; }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .form-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+    .field { display: flex; flex-direction: column; gap: 6px; flex: 1 1 165px; }
+    .field label { font-size: 0.73rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; }
+    .field input, .field select, .field textarea {
+      padding: 9px 12px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: #0b0a08;
+      color: var(--text);
+      font-size: 0.9rem;
+      width: 100%;
+    }
+
+    /* Calculator */
+    .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .calc-result {
+      background: var(--surface-2);
+      border: 1px solid var(--gold-dim);
+      border-radius: 8px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .calc-big { font-size: 1.7rem; font-weight: 700; color: var(--gold-light); }
+
+    /* Filters & Products */
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+    .pill {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.82rem;
+    }
+    .pill.active { border-color: var(--gold); color: var(--gold-light); background: #211b0f; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover { transform: translateY(-2px); border-color: var(--gold-dim); }
+    .card-media {
+      height: 190px;
+      background: radial-gradient(circle at center, #2b2211, #110e09);
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .card-media img { width: 100%; height: 100%; object-fit: cover; }
+    .card-media .icon-fallback { font-size: 2.8rem; color: var(--gold-light); }
+    .tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(11, 10, 8, 0.86);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold-light);
+      font-size: 0.68rem;
+      padding: 3px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .card-body { padding: 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .meta { font-size: 0.78rem; color: var(--gold); }
+    .title { font-size: 1.08rem; color: var(--text); }
+    .desc { font-size: 0.84rem; color: var(--muted); }
+    .price { font-size: 1.22rem; font-weight: 700; color: var(--gold-light); }
+    .subprice { font-size: 0.74rem; color: var(--muted); }
+    .card-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; padding-top: 10px; }
+
+    /* Articles */
+    .article-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .article-card h3 { font-size: 1.15rem; font-weight: 400; color: var(--gold-light); }
+    .article-card p { font-size: 0.88rem; color: var(--muted); }
+
+    /* Policy & Contact Grid */
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .policy-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.88rem; color: var(--muted); }
+    .policy-list strong { color: var(--text); }
+
+    /* Cart Drawer */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      z-index: 60;
+      display: none;
+      justify-content: flex-end;
+    }
+    .overlay.open { display: flex; }
+    .drawer {
+      width: 100%;
+      max-width: 430px;
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      padding: 22px;
+      height: 100%;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .drawer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .cart-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      padding: 14px 0;
+      margin-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 40px 24px;
+      margin-top: 30px;
+    }
+    .foot-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .foot-grid h4 { color: var(--gold-light); margin-bottom: 10px; letter-spacing: 1px; }
+    .foot-bottom {
+      max-width: 1240px;
+      margin: 24px auto 0;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <!-- Rate Ticker -->
+  <div class="ticker-bar sans">
+    <div class="ticker-items">
+      <span>24K Gold (Tola): <strong id="tick-24k">Rs 405,500</strong></span>
+      <span>24K Buying: <strong id="tick-buy">Rs 403,500</strong></span>
+      <span>21K (Tola): <strong id="tick-21k">Rs 354,813</strong></span>
+      <span id="tick-mode" class="badge">MANUAL</span>
+    </div>
+    <div id="tick-time" style="color: var(--muted); font-size: 0.76rem;">Syncing...</div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <a href="#" class="brand">AMIN <span>GOLD</span></a>
+    <nav class="sans">
+      <a href="#collections">Collections</a>
+      <a href="#calculator">Purity Calculator</a>
+      <a href="#gold-rates">Gold Rates</a>
+      <a href="#articles">Guides</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#privacy">Privacy</a>
+    </nav>
+    <div class="header-actions sans">
+      <a id="wa-top" href="#" target="_blank" class="btn btn-wa">WhatsApp</a>
+      <button class="btn btn-gold" onclick="openCart()">Bag (<span id="bag-count">0</span>)</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="kicker sans">House of Fine Gold · Diamond · Bridal</div>
+    <h1>Sovereign Craftsmanship, Transparent Gold</h1>
+    <p class="sans">Explore 24K, 22K, 21K, and 18K jewellery with live and manual gold rate control, instant purity valuation, online checkout, and direct WhatsApp ordering.</p>
+    <div class="hero-cta sans">
+      <a href="#collections" class="btn btn-gold">Shop Collections</a>
+      <a href="#calculator" class="btn">Gold Purity Calculator</a>
+    </div>
+  </section>
+
+  <!-- AdSense Top Banner Slot -->
+  <div class="ad-box sans">
+    Google AdSense Top Banner Slot — Replace with &lt;ins class="adsbygoogle"&gt; after AdSense approval.
+  </div>
+
+  <!-- Gold Rates & Admin Rate Control -->
+  <section id="gold-rates" class="container">
+    <div class="section-head">
+      <div>
+        <h2>Gold Rates Today</h2>
+        <p class="sans">Switch between Automatic Live Feed and Manual Rate Override (D1-backed when connected).</p>
+      </div>
+      <button class="btn sans" onclick="syncRates('auto')">Sync Auto Feed</button>
+    </div>
+
+    <div class="rates-grid sans">
+      <div class="rate-card"><div class="label">24K Selling / Tola</div><div id="r-24k" class="val">Rs 405,500</div><div class="note">11.664g Fine Gold</div></div>
+      <div class="rate-card"><div class="label">24K Buying / Tola</div><div id="r-buy" class="val">Rs 403,500</div><div class="note">Exchange / Buyback</div></div>
+      <div class="rate-card"><div class="label">22K Gold / Tola</div><div id="r-22k" class="val">Rs 371,708</div><div class="note">91.6% Purity</div></div>
+      <div class="rate-card"><div class="label">21K Gold / Tola</div><div id="r-21k" class="val">Rs 354,813</div><div class="note">87.5% Purity</div></div>
+      <div class="rate-card"><div class="label">18K Gold / Tola</div><div id="r-18k" class="val">Rs 304,125</div><div class="note">75.0% Purity</div></div>
+      <div class="rate-card"><div class="label">24K Per Gram</div><div id="r-gram" class="val">Rs 34,765</div><div class="note">Per Gram Basis</div></div>
+    </div>
+
+    <div class="panel sans">
+      <div class="form-row">
+        <div class="field">
+          <label>Rate Mode</label>
+          <select id="rate-mode-input">
+            <option value="manual">Manual Control</option>
+            <option value="auto">Automatic Feed</option>
+          </select>
+        </div>
+        <div class="field"><label>24K Sell (Rs / Tola)</label><input id="sell-input" type="number" placeholder="405500" /></div>
+        <div class="field"><label>24K Buy (Rs / Tola)</label><input id="buy-input" type="number" placeholder="403500" /></div>
+        <div class="field"><label>Admin PIN (default 1234)</label><input id="rate-pin" type="password" placeholder="1234" /></div>
+        <button class="btn btn-gold" onclick="applyRateUpdate()">Save Rate</button>
+      </div>
+      <div id="rate-status" style="margin-top:10px; font-size:0.82rem; color:var(--gold-light);"></div>
+    </div>
+  </section>
+
+  <!-- Gold Purity Calculator -->
+  <section id="calculator" class="container">
+    <div class="section-head">
+      <div>
+        <h2>Gold Purity & Value Calculator</h2>
+        <p class="sans">Calculate pure gold content and estimated value across 24K, 22K, 21K, 18K, or custom karats.</p>
+      </div>
+    </div>
+    <div class="calc-grid sans">
+      <div class="panel">
+        <div class="form-row">
+          <div class="field">
+            <label>Weight Value</label>
+            <input id="calc-weight" type="number" step="0.01" value="10" oninput="runCalculator()" />
+          </div>
+          <div class="field">
+            <label>Weight Unit</label>
+            <select id="calc-unit" onchange="runCalculator()">
+              <option value="g">Grams (g)</option>
+              <option value="tola">Tola (11.664g)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Purity Karat</label>
+            <select id="calc-karat" onchange="runCalculator()">
+              <option value="24">24K (99.9%)</option>
+              <option value="22">22K (91.6%)</option>
+              <option value="21" selected>21K (87.5%)</option>
+              <option value="18">18K (75.0%)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Making Charge / Gram (Rs)</label>
+            <input id="calc-making" type="number" value="2200" oninput="runCalculator()" />
+          </div>
+        </div>
+      </div>
+      <div class="calc-result">
+        <div>
+          <div style="font-size:0.78rem; color:var(--muted); text-transform:uppercase;">Estimated Total Value</div>
+          <div id="calc-total" class="calc-big">Rs 0</div>
+          <div id="calc-detail" style="font-size:0.84rem; color:var(--muted); margin-top:6px;"></div>
+        </div>
+        <button class="btn btn-wa" onclick="shareCalcWhatsApp()">Inquire This Quote on WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections & Admin Product Manager -->
+  <section id="collections" class="container">
+    <div class="section-head">
+      <div>
+        <h2>Fine Jewellery Catalogue</h2>
+        <p class="sans">Dynamic pricing based on current gold rate. Order online or via WhatsApp.</p>
+      </div>
+      <button class="btn sans" onclick="toggleAdminProd()">+ Admin Add Jewellery</button>
+    </div>
+
+    <div id="admin-prod-panel" class="panel sans" style="display:none; margin-bottom:22px;">
+      <h3 style="font-size:1.05rem; color:var(--gold-light); margin-bottom:12px;">Add New Jewellery Piece</h3>
+      <div class="form-row">
+        <div class="field"><label>Title</label><input id="p-title" type="text" placeholder="e.g. Royal 21K Bangle Pair" /></div>
+        <div class="field">
+          <label>Category</label>
+          <select id="p-cat">
+            <option>Gold Rings</option>
+            <option>Bangles & Kara</option>
+            <option>Necklaces</option>
+            <option>Diamond</option>
+            <option>Bridal</option>
+            <option>Gold Bars</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Karat</label>
+          <select id="p-karat">
+            <option value="24">24K</option>
+            <option value="22">22K</option>
+            <option value="21" selected>21K</option>
+            <option value="18">18K</option>
+          </select>
+        </div>
+        <div class="field"><label>Weight (grams)</label><input id="p-weight" type="number" step="0.01" placeholder="12.5" /></div>
+        <div class="field"><label>Making / Gram (Rs)</label><input id="p-making" type="number" placeholder="2200" /></div>
+        <div class="field"><label>Image URL (R2 or /images/...)</label><input id="p-img" type="text" placeholder="https://... or /images/ring.jpg" /></div>
+        <div class="field"><label>Admin PIN</label><input id="p-pin" type="password" placeholder="1234" /></div>
+        <button class="btn btn-gold" onclick="addProduct()">Publish Piece</button>
+      </div>
+      <div id="prod-status" style="margin-top:10px; font-size:0.82rem; color:var(--gold-light);"></div>
+    </div>
+
+    <div class="filters sans" id="cat-filters">
+      <button class="pill active" onclick="setCat('All', this)">All</button>
+      <button class="pill" onclick="setCat('Gold Rings', this)">Gold Rings</button>
+      <button class="pill" onclick="setCat('Bangles & Kara', this)">Bangles & Kara</button>
+      <button class="pill" onclick="setCat('Necklaces', this)">Necklaces</button>
+      <button class="pill" onclick="setCat('Diamond', this)">Diamond</button>
+      <button class="pill" onclick="setCat('Bridal', this)">Bridal</button>
+      <button class="pill" onclick="setCat('Gold Bars', this)">Gold Bars</button>
+    </div>
+
+    <div id="product-list" class="grid-3"></div>
+  </section>
+
+  <!-- AdSense Mid Slot -->
+  <div class="ad-box sans">
+    Google AdSense Mid-Page Responsive Slot
+  </div>
+
+  <!-- Educational Articles -->
+  <section id="articles" class="container">
+    <div class="section-head">
+      <div>
+        <h2>Gold & Jewellery Guides</h2>
+        <p class="sans">Original educational articles on karat purity, making charges, and smart gold buying.</p>
+      </div>
+    </div>
+    <div class="grid-3 sans">
+      <article class="article-card">
+        <h3>24K vs 22K, 21K & 18K Gold Explained</h3>
+        <p>24K gold is 99.9% pure and ideal for bars and coins, while 22K (91.6%), 21K (87.5%), and 18K (75.0%) blend alloy metals for structural durability in rings, karas, and bridal sets.</p>
+      </article>
+      <article class="article-card">
+        <h3>How Gold Weight & Making Charges Shape Price</h3>
+        <p>Jewellery valuation combines pure gold value (based on karat purity and weight) with craftsmanship/making charges. Checking both separately keeps pricing transparent when comparing designs.</p>
+      </article>
+      <article class="article-card">
+        <h3>Caring for Gold & Diamond Jewellery at Home</h3>
+        <p>Store pieces in soft pouches away from harsh chemicals, perfumes, and abrasion, and inspect prongs periodically to keep gemstones secure over years of wear.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- About, Contact & Policies -->
+  <section id="about" class="container">
+    <div class="section-head">
+      <div>
+        <h2>About AMIN GOLD</h2>
+        <p class="sans">Craftsmanship, hallmark transparency, and client-first service.</p>
+      </div>
+    </div>
+    <p class="sans" style="color:var(--muted); max-width:860px;">
+      AMIN GOLD crafts fine gold, diamond, and bridal jewellery with transparent per-tola and per-gram rate breakdowns. Every listing shows weight, karat purity, gold value, and making charges so buyers can shop online or consult our team on WhatsApp.
+    </p>
+  </section>
+
+  <section id="contact" class="container">
+    <div class="section-head">
+      <div>
+        <h2>Contact Client Concierge</h2>
+        <p class="sans">Reach out for custom bridal orders, rate inquiries, or insured delivery support.</p>
+      </div>
+    </div>
+    <div class="two-col sans">
+      <div class="panel">
+        <div class="form-row">
+          <div class="field"><label>Your Name</label><input id="c-name" type="text" placeholder="Full name" /></div>
+          <div class="field"><label>Email</label><input id="c-email" type="email" placeholder="you@example.com" /></div>
+        </div>
+        <div class="form-row" style="margin-top:10px;">
+          <div class="field"><label>Phone / WhatsApp</label><input id="c-phone" type="text" placeholder="+92 300 0000000" /></div>
+          <div class="field"><label>Subject</label><input id="c-subject" type="text" placeholder="Custom Order / Gold Rate" /></div>
+        </div>
+        <div class="field" style="margin-top:10px;">
+          <label>Message</label>
+          <textarea id="c-msg" rows="3" placeholder="How can AMIN GOLD assist you?"></textarea>
+        </div>
+        <button class="btn btn-gold" style="margin-top:12px;" onclick="sendContact()">Send Inquiry</button>
+        <div id="c-status" style="margin-top:8px; font-size:0.84rem; color:var(--gold-light);"></div>
+      </div>
+
+      <div id="privacy" class="panel">
+        <h3 style="font-size:1.1rem; color:var(--gold-light); margin-bottom:12px;">Privacy, Delivery & Return Policies</h3>
+        <ul class="policy-list">
+          <li><strong>Privacy Policy:</strong> Order and contact details submitted on AMIN GOLD are used strictly to process orders, respond to inquiries, and provide customer support.</li>
+          <li><strong>Cookies & Advertising:</strong> Essential browser storage preserves your bag and preferences. Third-party advertising such as Google AdSense may use cookies in accordance with Google policies.</li>
+          <li><strong>Delivery & Insurance:</strong> Orders ship in sealed, insured packaging with clear itemization of weight, purity, and charges.</li>
+          <li><strong>Returns & Exchange:</strong> Unworn items with intact security tags and invoice may be reviewed for return or exchange under store policy.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="foot-grid sans">
+      <div>
+        <h4>AMIN GOLD</h4>
+        <p>Fine Gold, Diamond & Bridal Jewellery.<br/>Sat–Thu 12:30 PM – 8:30 PM · Fri 3:30 PM – 8:30 PM</p>
+      </div>
+      <div>
+        <h4>Direct Channels</h4>
+        <p>WhatsApp: +92 300 0000000<br/>Email: concierge@amingold.example.com</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <p><a href="#collections">Collections</a> · <a href="#calculator">Calculator</a> · <a href="#articles">Guides</a> · <a href="#privacy">Privacy</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom sans">© 2026 AMIN GOLD. All rights reserved.</div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div id="cart-overlay" class="overlay" onclick="if(event.target === this) closeCart()">
+    <div class="drawer sans">
+      <div class="drawer-head">
+        <h3>Shopping Bag</h3>
+        <button class="btn btn-sm" onclick="closeCart()">Close</button>
+      </div>
+      <div id="bag-items"></div>
+      <div class="cart-total"><span>Total</span><span id="bag-total">Rs 0</span></div>
+
+      <h4 style="margin:12px 0 8px; color:var(--gold-light);">Online Checkout</h4>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <div class="field"><label>Full Name</label><input id="o-name" type="text" placeholder="Customer name" /></div>
+        <div class="field"><label>Phone / WhatsApp</label><input id="o-phone" type="text" placeholder="03XX-XXXXXXX" /></div>
+        <div class="field"><label>City</label><input id="o-city" type="text" placeholder="City" /></div>
+        <div class="field"><label>Address</label><textarea id="o-addr" rows="2" placeholder="Delivery address"></textarea></div>
+        <div class="field">
+          <label>Payment Method</label>
+          <select id="o-pay">
+            <option value="Bank Transfer">Bank Transfer</option>
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="Card Payment">Card Payment</option>
+          </select>
+        </div>
+        <button class="btn btn-gold" onclick="placeOnlineOrder()">Submit Online Order</button>
+        <button class="btn btn-wa" onclick="orderBagWhatsApp()">Order Bag on WhatsApp</button>
+        <div id="o-status" style="font-size:0.84rem; color:var(--gold-light);"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = "923000000000"; // Replace with your WhatsApp number (digits only)
+    const TOLA_GRAMS = 11.664;
+
+    let rates = {
+      mode: "manual",
+      rate24kTola: 405500,
+      buying24kTola: 403500,
+      rate22kTola: Math.round((405500 * 22) / 24),
+      rate21kTola: Math.round((405500 * 21) / 24),
+      rate18kTola: Math.round((405500 * 18) / 24),
+      perGram24k: Math.round(405500 / TOLA_GRAMS),
+      source: "AMIN GOLD Manual Rate",
+      lastUpdated: new Date().toISOString()
+    };
+
+    const DEFAULT_PRODUCTS = [
+      { id: 1, title: "Sovereign Cocktail Ring in 21K Gold", category: "Gold Rings", karat: 21, weight_g: 9.59, making_per_g: 2200, status: "Ready to ship", icon: "💍", image_url: "", description: "Hand-finished 21K gold statement ring balanced for daily luxury wear." },
+      { id: 2, title: "Imperial Single Kara in 21K Gold", category: "Bangles & Kara", karat: 21, weight_g: 34.2, making_per_g: 2400, status: "Ready to ship", icon: "⭕", image_url: "", description: "Sculpted 21K kara with smooth inner comfort profile." },
+      { id: 3, title: "Heritage Choker Necklace in 22K", category: "Necklaces", karat: 22, weight_g: 28.5, making_per_g: 2800, status: "Made on request", icon: "📿", image_url: "", description: "Artisanal 22K gold choker inspired by classic vault pieces." },
+      { id: 4, title: "Solitaire Diamond Ring in 18K Gold", category: "Diamond", karat: 18, weight_g: 4.8, making_per_g: 6500, status: "Ready to ship", icon: "💎", image_url: "", description: "Precision-set brilliance mounted in 18K gold." },
+      { id: 5, title: "Royal Bridal Set in 22K Gold", category: "Bridal", karat: 22, weight_g: 62.0, making_per_g: 3000, status: "Made on request", icon: "👑", image_url: "", description: "Complete bridal necklace and earring ensemble crafted in 22K gold." },
+      { id: 6, title: "AMIN 24K Mint Gold Bar (1 Tola)", category: "Gold Bars", karat: 24, weight_g: 11.664, making_per_g: 250, status: "Ready to ship", icon: "🪙", image_url: "", description: "999.9 fine 24K gold bar weighing 11.664g (1 tola)." }
+    ];
+
+    let products = [...DEFAULT_PRODUCTS];
+    let selectedCategory = "All";
+    let bag = [];
+
+    const fmt = (n) => "Rs " + Math.round(Number(n || 0)).toLocaleString("en-PK");
+
+    function calcItemPrice(item) {
+      const purity = Number(item.karat || 21) / 24;
+      const weight = Number(item.weight_g || 0);
+      const makingPerG = Number(item.making_per_g || 0);
+      const goldVal = rates.perGram24k * purity * weight;
+      const makingVal = makingPerG * weight;
+      return { total: Math.round(goldVal + makingVal), goldVal: Math.round(goldVal), makingVal: Math.round(makingVal) };
+    }
+
+    function renderAll() {
+      document.getElementById("tick-24k").textContent = fmt(rates.rate24kTola);
+      document.getElementById("tick-buy").textContent = fmt(rates.buying24kTola);
+      document.getElementById("tick-21k").textContent = fmt(rates.rate21kTola);
+      document.getElementById("tick-mode").textContent = (rates.mode || "manual").toUpperCase();
+      document.getElementById("tick-time").textContent = `${rates.source || ""} · ${new Date(rates.lastUpdated).toLocaleTimeString()}`;
+
+      document.getElementById("r-24k").textContent = fmt(rates.rate24kTola);
+      document.getElementById("r-buy").textContent = fmt(rates.buying24kTola);
+      document.getElementById("r-22k").textContent = fmt(rates.rate22kTola);
+      document.getElementById("r-21k").textContent = fmt(rates.rate21kTola);
+      document.getElementById("r-18k").textContent = fmt(rates.rate18kTola);
+      document.getElementById("r-gram").textContent = fmt(rates.perGram24k);
+
+      document.getElementById("wa-top").href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Assalam-o-Alaikum AMIN GOLD! I would like to inquire about today's gold rates and jewellery.")}`;
+
+      runCalculator();
+      renderProducts();
+      renderBag();
+    }
+
+    function runCalculator() {
+      const rawW = Number(document.getElementById("calc-weight").value || 0);
+      const unit = document.getElementById("calc-unit").value;
+      const karat = Number(document.getElementById("calc-karat").value || 21);
+      const makingPerG = Number(document.getElementById("calc-making").value || 0);
+
+      const grams = unit === "tola" ? rawW * TOLA_GRAMS : rawW;
+      const goldVal = rates.perGram24k * (karat / 24) * grams;
+      const makingVal = makingPerG * grams;
+      const total = Math.round(goldVal + makingVal);
+
+      document.getElementById("calc-total").textContent = fmt(total);
+      document.getElementById("calc-detail").textContent =
+        `Weight: ${grams.toFixed(2)}g (${(grams / TOLA_GRAMS).toFixed(3)} tola) · ${karat}K Gold: ${fmt(goldVal)} · Making: ${fmt(makingVal)}`;
+      return { grams, karat, total };
+    }
+
+    function shareCalcWhatsApp() {
+      const c = runCalculator();
+      const txt = `Assalam-o-Alaikum AMIN GOLD! Purity Calculator Quote: ${c.grams.toFixed(2)}g of ${c.karat}K gold — Estimated Total: ${fmt(c.total)}.`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(txt)}`, "_blank");
+    }
+
+    function renderProducts() {
+      const list = selectedCategory === "All" ? products : products.filter(p => p.category === selectedCategory);
+      const el = document.getElementById("product-list");
+      el.innerHTML = list.map(p => {
+        const pr = calcItemPrice(p);
+        const waMsg = encodeURIComponent(`Assalam-o-Alaikum AMIN GOLD! I want to order: ${p.title} (${p.karat}K · ${p.weight_g}g) — Estimated Price: ${fmt(pr.total)}.`);
+        const media = p.image_url
+          ? `<img src="${p.image_url}" alt="${p.title}" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" /><div class="icon-fallback" style="display:none;">${p.icon || "💍"}</div>`
+          : `<div class="icon-fallback">${p.icon || "💍"}</div>`;
+
+        return `
+          <div class="card sans">
+            <div class="card-media">
+              <span class="tag">${p.status || "Ready to ship"}</span>
+              ${media}
+            </div>
+            <div class="card-body">
+              <div class="meta">${p.karat}K · ${p.weight_g}g · ${p.category}</div>
+              <div class="title">${p.title}</div>
+              <div class="desc">${p.description || ""}</div>
+              <div class="price">${fmt(pr.total)}</div>
+              <div class="subprice">Gold: ${fmt(pr.goldVal)} + Making: ${fmt(pr.makingVal)}</div>
+              <div class="card-actions">
+                <button class="btn btn-gold" onclick="addBag(${p.id})">Add to Bag</button>
+                <a class="btn btn-wa" target="_blank" href="https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}">WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function setCat(cat, btn) {
+      selectedCategory = cat;
+      document.querySelectorAll("#cat-filters .pill").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderProducts();
+    }
+
+    function toggleAdminProd() {
+      const box = document.getElementById("admin-prod-panel");
+      box.style.display = box.style.display === "none" ? "block" : "none";
+    }
+
+    async function addProduct() {
+      const title = document.getElementById("p-title").value.trim();
+      const category = document.getElementById("p-cat").value;
+      const karat = Number(document.getElementById("p-karat").value);
+      const weight_g = Number(document.getElementById("p-weight").value);
+      const making_per_g = Number(document.getElementById("p-making").value);
+      const image_url = document.getElementById("p-img").value.trim();
+      const pin = document.getElementById("p-pin").value;
+      const statusEl = document.getElementById("prod-status");
+
+      if (!title || !weight_g) {
+        statusEl.textContent = "Please provide a title and weight in grams.";
+        return;
+      }
+
+      try {
+        const res = await fetch("/api/products", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ pin, title, category, karat, weight_g, making_per_g, image_url })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          statusEl.textContent = data.error || "Failed to add product.";
+          return;
+        }
+        statusEl.textContent = "Product saved to D1 database!";
+        await loadProducts();
+      } catch {
+        // Browser fallback when previewing without backend
+        if (pin !== "1234") {
+          statusEl.textContent = "Invalid Admin PIN (default 1234).";
+          return;
+        }
+        products.unshift({ id: Date.now(), title, category, karat, weight_g, making_per_g, status: "Ready to ship", icon: "💍", image_url, description: "" });
+        statusEl.textContent = "Added in browser preview (connect D1 Worker for permanent storage).";
+        renderProducts();
+      }
+    }
+
+    function addBag(id) {
+      const item = products.find(p => p.id === id);
+      if (!item) return;
+      const found = bag.find(x => x.id === id);
+      if (found) found.qty += 1;
+      else bag.push({ ...item, qty: 1 });
+      renderBag();
+      openCart();
+    }
+
+    function removeBag(id) {
+      bag = bag.filter(x => x.id !== id);
+      renderBag();
+    }
+
+    function renderBag() {
+      document.getElementById("bag-count").textContent = bag.reduce((s, x) => s + x.qty, 0);
+      const box = document.getElementById("bag-items");
+      if (bag.length === 0) {
+        box.innerHTML = `<p style="color:var(--muted); font-size:0.88rem;">Your shopping bag is empty.</p>`;
+        document.getElementById("bag-total").textContent = "Rs 0";
+        return;
+      }
+      let total = 0;
+      box.innerHTML = bag.map(x => {
+        const line = calcItemPrice(x).total * x.qty;
+        total += line;
+        return `
+          <div class="cart-row">
+            <div>
+              <strong>${x.title}</strong>
+              <div style="font-size:0.78rem; color:var(--muted);">${x.karat}K · ${x.weight_g}g × ${x.qty}</div>
+              <div style="font-size:0.86rem; color:var(--gold-light);">${fmt(line)}</div>
+            </div>
+            <button class="btn btn-sm" onclick="removeBag(${x.id})">×</button>
+          </div>
+        `;
+      }).join("");
+      document.getElementById("bag-total").textContent = fmt(total);
+    }
+
+    function openCart() { document.getElementById("cart-overlay").classList.add("open"); }
+    function closeCart() { document.getElementById("cart-overlay").classList.remove("open"); }
+
+    async function syncRates(mode) {
+      try {
+        const res = await fetch(`/api/rates${mode ? `?mode=${mode}` : ""}`);
+        if (res.ok) {
+          rates = await res.json();
+          renderAll();
+        }
+      } catch {
+        renderAll();
+      }
+    }
+
+    async function applyRateUpdate() {
+      const mode = document.getElementById("rate-mode-input").value;
+      const sell = Number(document.getElementById("sell-input").value);
+      const buy = Number(document.getElementById("buy-input").value);
+      const pin = document.getElementById("rate-pin").value;
+      const st = document.getElementById("rate-status");
+
+      try {
+        const res = await fetch("/api/rates/manual", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ pin, mode, rate24kTola: sell, buying24kTola: buy })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          st.textContent = data.error || "Update rejected.";
+          return;
+        }
+        rates = data;
+        st.textContent = `Saved (${rates.mode.toUpperCase()}) — ${rates.source}`;
+        renderAll();
+      } catch {
+        if (pin !== "1234") {
+          st.textContent = "Invalid Admin PIN (default 1234).";
+          return;
+        }
+        const sVal = sell || rates.rate24kTola;
+        const bVal = buy || sVal - 2000;
+        rates = {
+          mode,
+          rate24kTola: sVal,
+          buying24kTola: bVal,
+          rate22kTola: Math.round((sVal * 22) / 24),
+          rate21kTola: Math.round((sVal * 21) / 24),
+          rate18kTola: Math.round((sVal * 18) / 24),
+          perGram24k: Math.round(sVal / TOLA_GRAMS),
+          source: mode === "auto" ? "Auto Mode (Preview)" : "Manual Rate (Preview)",
+          lastUpdated: new Date().toISOString()
+        };
+        st.textContent = `Updated in browser preview (${rates.mode.toUpperCase()}).`;
+        renderAll();
+      }
+    }
+
+    async function loadProducts() {
+      try {
+        const res = await fetch("/api/products");
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data.products) && data.products.length > 0) {
+            products = data.products;
+          }
+        }
+      } catch {}
+      renderProducts();
+    }
+
+    async function placeOnlineOrder() {
+      const st = document.getElementById("o-status");
+      if (bag.length === 0) { st.textContent = "Your bag is empty."; return; }
+      const customerName = document.getElementById("o-name").value.trim();
+      const phone = document.getElementById("o-phone").value.trim();
+      const city = document.getElementById("o-city").value.trim();
+      const address = document.getElementById("o-addr").value.trim();
+      const paymentMethod = document.getElementById("o-pay").value;
+      if (!customerName || !phone || !city) { st.textContent = "Please fill name, phone, and city."; return; }
+
+      const items = bag.map(x => ({ title: x.title, qty: x.qty, price: calcItemPrice(x).total }));
+      const total = items.reduce((s, i) => s + i.price * i.qty, 0);
+
+      try {
+        const res = await fetch("/api/order", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ customerName, phone, city, address, paymentMethod, items, total })
+        });
+        const data = await res.json();
+        if (data.success) {
+          st.textContent = `Order confirmed! Reference: ${data.orderId}`;
+          bag = [];
+          renderBag();
+        } else {
+          st.textContent = data.error || "Order failed.";
+        }
+      } catch {
+        const ref = "AG-PREVIEW-" + Math.floor(1000 + Math.random() * 9000);
+        st.textContent = `Preview order recorded (${ref}). Connect D1 Worker for database orders.`;
+        bag = [];
+        renderBag();
+      }
+    }
+
+    function orderBagWhatsApp() {
+      if (bag.length === 0) return;
+      const lines = bag.map(x => `- ${x.title} (${x.karat}K, ${x.weight_g}g) x${x.qty}: ${fmt(calcItemPrice(x).total * x.qty)}`);
+      const total = bag.reduce((s, x) => s + calcItemPrice(x).total * x.qty, 0);
+      const name = document.getElementById("o-name").value.trim();
+      const city = document.getElementById("o-city").value.trim();
+      const text = `Assalam-o-Alaikum AMIN GOLD!%0AOrder:%0A${encodeURIComponent(lines.join("
+"))}%0A%0ATotal: ${encodeURIComponent(fmt(total))}${name ? "%0AName: " + encodeURIComponent(name) : ""}${city ? "%0ACity: " + encodeURIComponent(city) : ""}`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank");
+    }
+
+    async function sendContact() {
+      const st = document.getElementById("c-status");
+      const name = document.getElementById("c-name").value.trim();
+      const email = document.getElementById("c-email").value.trim();
+      const phone = document.getElementById("c-phone").value.trim();
+      const subject = document.getElementById("c-subject").value.trim();
+      const message = document.getElementById("c-msg").value.trim();
+      if (!name || !email || !message) { st.textContent = "Name, email, and message are required."; return; }
+
+      try {
+        const res = await fetch("/api/contact", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ name, email, phone, subject, message })
+        });
+        const data = await res.json();
+        st.textContent = data.message || data.error || "Sent.";
+      } catch {
+        st.textContent = "Inquiry captured in preview. Connect D1 Worker to save messages.";
+      }
+    }
+
+    renderAll();
+    syncRates();
+    loadProducts();
+  </script>
+</body>
+</html>

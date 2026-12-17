@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amingold.example.com/sitemap.xml
