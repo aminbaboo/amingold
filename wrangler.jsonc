@@ -1,17 +1,1 @@
-{
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "amingold",
-  "main": "src/index.ts",
-  "compatibility_date": "2026-12-17",
-  "assets": {
-    "directory": "./public",
-    "binding": "ASSETS"
-  },
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "amin-gold-db",
-      "database_id": "PASTE-YOUR-REAL-UUID-FROM-CLOUDFLARE-D1"
-    }
-  ]
-}
+npx wrangler d1 execute amin-gold-db --remote --file=./schema.sql
