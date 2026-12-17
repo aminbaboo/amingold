@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "amin-gold",
+  "name": "amingold",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-17",
   "assets": {
@@ -11,7 +11,7 @@
     {
       "binding": "DB",
       "database_name": "amin-gold-db",
-      "database_id": "YOUR-ACTUAL-D1-UUID-HERE"
+      "database_id": "PASTE-YOUR-REAL-UUID-FROM-CLOUDFLARE-D1"
     }
   ]
 }
